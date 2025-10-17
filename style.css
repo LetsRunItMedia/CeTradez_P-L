@@ -1,0 +1,140 @@
+/* iOS 18 liquid glass aesthetic */
+body {
+  font-family: "SF Pro Display", "Helvetica Neue", sans-serif;
+  background: linear-gradient(135deg, rgba(25,25,30,0.8), rgba(15,15,25,0.9));
+  color: #fff;
+  margin: 0;
+  padding: 0;
+  backdrop-filter: blur(20px);
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: flex-start;
+}
+
+.app-container {
+  margin-top: 2rem;
+  background: rgba(255, 255, 255, 0.1);
+  border-radius: 25px;
+  box-shadow: 0 8px 32px rgba(0, 0, 0, 0.3);
+  padding: 20px;
+  width: 95%;
+  max-width: 900px;
+  backdrop-filter: blur(20px);
+}
+
+header {
+  text-align: center;
+}
+
+h1 {
+  font-size: 1.8em;
+  margin-bottom: 0.5rem;
+  background: linear-gradient(90deg, #00ffff, #66ccff);
+  -webkit-background-clip: text;
+  color: transparent;
+  font-weight: 700;
+}
+
+nav {
+  display: flex;
+  justify-content: center;
+  gap: 10px;
+  margin-bottom: 1rem;
+}
+
+nav button {
+  background: rgba(255, 255, 255, 0.15);
+  border: none;
+  color: white;
+  padding: 8px 16px;
+  border-radius: 12px;
+  font-size: 1rem;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+nav button.active, nav button:hover {
+  background: linear-gradient(90deg, #00e0ff, #0080ff);
+  box-shadow: 0 0 15px rgba(0, 224, 255, 0.4);
+}
+
+.controls {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 10px;
+  margin-bottom: 20px;
+}
+
+input, select {
+  background: rgba(255,255,255,0.1);
+  border: none;
+  color: white;
+  padding: 8px 10px;
+  border-radius: 10px;
+  outline: none;
+}
+
+.calendar {
+  display: grid;
+  grid-template-columns: repeat(7, 1fr);
+  gap: 10px;
+}
+
+.day {
+  background: rgba(255,255,255,0.1);
+  border-radius: 15px;
+  padding: 10px;
+  text-align: center;
+  transition: all 0.3s ease;
+}
+
+.day input {
+  width: 80%;
+  background: rgba(255,255,255,0.15);
+  color: #fff;
+  border: none;
+  border-radius: 8px;
+  text-align: center;
+  margin-top: 5px;
+  padding: 5px;
+}
+
+.day.profit {
+  background: rgba(0, 255, 100, 0.15);
+  box-shadow: 0 0 10px rgba(0, 255, 100, 0.3);
+}
+
+.day.loss {
+  background: rgba(255, 0, 0, 0.15);
+  box-shadow: 0 0 10px rgba(255, 0, 0, 0.3);
+}
+
+.summary {
+  margin-top: 20px;
+  text-align: center;
+  font-size: 1.3em;
+}
+
+#monthlyTotal.green {
+  color: #00ff88;
+}
+
+#monthlyTotal.red {
+  color: #ff5555;
+}
+
+#yearView {
+  display: none;
+  height: 400px;
+}
+
+section.active {
+  display: block;
+}
+
+canvas {
+  width: 100% !important;
+  max-height: 400px;
+}

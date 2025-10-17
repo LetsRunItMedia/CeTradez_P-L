@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Ce Trading P&L Chart</title>
+  <link rel="stylesheet" href="style.css" />
+  <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+</head>
+<body>
+  <div class="app-container">
+    <header>
+      <h1>Ce Trading P&L Chart</h1>
+      <nav>
+        <button id="monthViewBtn" class="active">📆 Monthly</button>
+        <button id="yearViewBtn">📊 Yearly</button>
+      </nav>
+    </header>
+
+    <main>
+      <!-- Monthly View -->
+      <section id="monthView" class="active">
+        <div class="controls">
+          <label>Starting Amount ($): </label>
+          <input type="number" id="startingAmount" placeholder="Enter starting amount" />
+          <select id="monthSelect"></select>
+          <select id="yearSelect"></select>
+        </div>
+
+        <div id="calendar" class="calendar"></div>
+
+        <div class="summary">
+          <h2>Monthly Total: <span id="monthlyTotal">$0.00</span></h2>
+        </div>
+      </section>
+
+      <!-- Yearly View -->
+      <section id="yearView">
+        <canvas id="yearChart"></canvas>
+      </section>
+    </main>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
